@@ -1,0 +1,26 @@
+.founder-section {
+    background-color: #001f5b;
+    padding: 60px 20px;
+    text-align: center;
+    color: white;
+}
+
+.avatar-sport {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 5px solid #ff4500;
+    margin-bottom: 20px;
+}
+
+.founder-name {
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.founder-bio {
+    max-width: 500px;
+    margin: 0 auto;
+    opacity: 0.8;
+}

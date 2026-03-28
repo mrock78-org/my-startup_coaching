@@ -1,0 +1,92 @@
+@import url("components/banner.css");
+@import url("components/cards.css");
+@import url("components/avatar.css");
+@import url("components/buttons.css");
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: 'Open Sans', sans-serif;
+    background-color: #f4f7f6; /* Gris très clair sportif */
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+    .stages-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+
+@media (max-width: 992px) {
+  .banner-sport h1 {
+    font-size: 3rem;
+    letter-spacing: 8px;
+  }
+  
+  .stages-container {
+    gap: 20px;
+    padding: 40px 15px;
+  }
+
+  .stage-card {
+    width: 280px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .banner-sport {
+    padding: 100px 0;
+  }
+
+  .banner-sport h1 {
+    font-size: 2.2rem;
+    letter-spacing: 4px;
+  }
+
+  .banner-sport h2 {
+    font-size: 1rem;
+    padding: 0 10px;
+  }
+
+
+  .stages-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .stage-card {
+    width: 90%; 
+    max-width: 350px;
+  }
+
+  .avatar-sport {
+    width: 120px;
+    height: 120px;
+  }
+
+  .founder-name {
+    font-size: 1.4rem;
+    letter-spacing: 3px;
+  }
+}
+
+@media (max-width: 480px) {
+  .btn-sport {
+    padding: 15px 25px;
+    font-size: 0.9rem;
+  }
+  
+  .founder-bio {
+    font-size: 0.85rem;
+    padding: 0 10px;
+  }
+}

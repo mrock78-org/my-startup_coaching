@@ -1,0 +1,16 @@
+.banner-sport {
+    background: linear-gradient(rgba(0,31,91,0.7), rgba(0,31,91,0.7)), url("../../images/banner.png");
+    background-size: cover;
+    background-position: center;
+    padding: 150px 0;
+    text-align: center;
+    color: white;
+}
+
+.banner-sport h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 4rem;
+    letter-spacing: 12px;
+    margin: 0;
+}
+
